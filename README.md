@@ -1,13 +1,13 @@
 # Spieltag – Fußballturnier
 
-Installierbare Web-App zur Verwaltung eines eintägigen Fußballturniers. Der Spielplan wird automatisch aus den Teams erstellt; die Spiele lassen sich auf bis zu zwei Plätzen parallel anzeigen.
+Installierbare Web-App für eintägige Fußballturniere. Teams hinzufügen, Zahl der Gruppenspiele pro Team und verfügbare Plätze einstellen, Spielplan erstellen und Ergebnisse live in die Tabelle übernehmen.
+
+Alle Teams erhalten gleich viele Gruppenspiele; dieselben Gegner werden höchstens zweimal angesetzt. Bei ungerader Teamzahl bietet die App nur gerade Spielzahlen an, damit die Spiele gleichmäßig aufgehen. Die vier besten Teams erreichen Halbfinale und Finale.
 
 ## Auf dem iPhone installieren
 
-1. Öffne die veröffentlichte Spieltag-Seite in Safari.
-2. Tippe auf **Teilen** und wähle **Zum Home-Bildschirm**.
-3. Öffne Spieltag anschließend über das neue Symbol.
+Die veröffentlichte App in Safari öffnen, auf **Teilen** tippen und **Zum Home-Bildschirm** auswählen.
 
 ## Speicherung
 
-Turnierdaten werden im Browser des jeweiligen Geräts gespeichert. Eine automatische Synchronisierung zwischen iPhone und Mac ist noch nicht eingerichtet.
+Turnierdaten werden lokal auf dem jeweiligen Gerät gespeichert. Eine automatische Synchronisierung zwischen iPhone und Mac ist noch nicht eingerichtet.
